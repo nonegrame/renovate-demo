@@ -2,8 +2,6 @@
 
 使用 **GitHub Actions 自架 Renovate**，定期檢查 Docker Hub 上 Base Image 的 Tag。當**同一個 Tag** 指向新的 SHA256 Digest 時，Renovate 自動建立 Pull Request；不自動升級版本 Tag。
 
-> 本 branch（`dockerhub-version`）是改用 GCP Artifact Registry 之前的版本，只處理公開的 Docker Hub Image，**不需要任何 Registry 認證**。需要私人 Artifact Registry 請改用 `master` branch。
-
 ## 運作方式
 
 ```text
